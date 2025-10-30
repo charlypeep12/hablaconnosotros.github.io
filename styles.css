@@ -1,0 +1,32 @@
+/* ESTILO PROFESIONAL AZUL MECATRÓNICA */
+ body { font-family: 'Segoe UI', sans-serif;
+     margin: 0; background: #0c8ac4; color: #003366; } 
+     .hero { text-align: center; padding: 60px 20px; 
+        background: linear-gradient(#003366, #0055aa); 
+        color: white; } .hero-img { max-width: 180px; 
+            display: block; margin: 0 auto 15px; border-radius: 12px; } 
+            .boton { background: #007bff; color: white;
+                 padding: 12px 20px; border: none;
+                  border-radius: 8px; cursor: pointer;
+                   text-decoration: none; display: inline-block;
+                    margin-top: 20px; } .boton:hover { background: #005fcc; } 
+                    
+                    .formulario { background: white; max-width: 550px;
+                         margin: 40px auto; padding: 25px; border-radius: 12px;
+                          box-shadow: 0 4px 12px rgba(0,0,0,0.15); } 
+                          input, textarea, select { width: 100%; padding: 10px;
+                             margin-top: 6px; margin-bottom: 15px; border: 1px solid #d9d9d9; 
+                             border-radius: 8px; } textarea { height: 150px; resize: vertical; } 
+                             #confirmacion { color: #008000; }
+
+/* ...existing code... */
+footer{
+  background:#1176e2;
+  color:#e6f2ff;
+  padding:1rem;
+  text-align:center;
+  border-top:4px solid rgba(255,255,255,0.03);
+}
+footer a{color:inherit;text-decoration:underline}
+footer .credits{font-size:0.85rem;opacity:0.9;margin:0}
+/* ...existing code... */

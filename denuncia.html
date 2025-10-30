@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buzón de Denuncia</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>Canal de Denuncia Confidencial</h1>
+    <p>TU REPORTE ES SEGURO Y CONFIDENCIAL</p>
+  </header>
+  <main class="inicio">
+    <form id="denunciaForm" action="https://formspree.io/f/xzzkpgwp" method="POST" class="formulario">
+      <h2>Enviar denuncia / queja</h2>
+      <label>Tipo de envío *</label>
+      <select name="modo" id="anonimo" required>
+        <option value="anonimo">Anónimo</option>
+        <option value="identificado">Con datos</option>
+      </select>
+      <div class="opcional">
+        <label>Nombre completo (opcional)</label>
+        <input type="text" name="nombre" placeholder="Ingresa tu nombre" />
+        <label>Correo electrónico (opcional)</label>
+        <input type="email" name="email" placeholder="ejemplo@correo.com" />
+      </div>
+      <label>Tipo de reporte *</label>
+      <select name="tipo" required>
+        <option value="queja">Queja</option>
+        <option value="denuncia">Denuncia</option>
+        <option value="sugerencia">Sugerencia</option>
+      </select>
+      <label>Asunto *</label>
+      <input type="text" name="asunto" required placeholder="Resumen breve" />
+      <label>Descripción detallada *</label>
+      <textarea name="mensaje" required placeholder="Describe la situación..."></textarea>
+      <label>URL de evidencia (opcional)</label>
+      <input type="url" name="evidencia" placeholder="https://ejemplo.com" />
+      <p id="estadoEnvio" style="display:none;">Enviando...</p>
+      
+      <button type="submit" class="boton">Enviar denuncia</button>
+      <button onclick="window.location.href='index.html'" type="button" class="boton">🔙 Regresar al inicio</button>
+    </form>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
